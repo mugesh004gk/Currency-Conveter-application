@@ -1,0 +1,124 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.currencyconveter{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: radial-gradient(circle at center, #1e3c72, #1b2735, #000000);
+
+    
+}
+.currencyheading{
+    color:#fffcfc63;
+    font-size:25px;
+}
+.converterContainer{
+    border: 1px solid black;
+    width:500px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+.currencycon{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    gap: 20px;
+
+    
+}
+.countrySelectedbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.currencyselect{
+    background-color: rgba(255, 93, 24, 0.953);
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 24px;
+    border: none;
+    outline:none;
+    color: rgba(208, 208, 208, 0.707);
+}
+.currencyTarget{
+    background-color: rgba(140, 25, 255, 0.774);
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 24px;
+    border: none;
+    outline:none;
+    color: rgba(255, 255, 255, 0.552);
+
+}
+.inputs{
+    background-color:rgba(255, 254, 254, 0.255);
+    padding: 14px;
+    border-radius:20px;
+    border: none;
+    outline:none;
+    margin-top: 20px;
+    color: white;
+}
+.results{
+    background-color:rgba(255, 254, 254, 0.255);
+    color: white;
+    padding: 14px;
+    border-radius:20px;
+    border: none;
+    outline:none;
+    margin-top: 20px;
+}
+.convertbtn{
+    margin-top: 20px;
+    /* border: 1px solid white; */
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #16780faf;
+    color: rgba(240, 255, 255, 0.642);
+}
+.convertbtn2{
+     margin-top: 15px;
+    /* border: 1px solid white; */
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #16780faf;
+    color: rgba(240, 255, 255, 0.642);
+}
+.errorval{
+    color: red;
+    margin-top: 10px;
+}
+@media screen and (max-width:576px) {
+
+.converterContainer{
+    width: 90%;   
+}
+.currencyheading{
+    font-size: 19px;
+}
+.currencycon{
+    width: 100%;
+}
+.countrySelectedbox{
+    width: 50%;
+    font-size: 15px;
+}
+
+}
